@@ -1,0 +1,85 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace The_SmartPhone_Manager
+{
+	public class SmartPhone
+	{
+		#region private member variables
+		private string _brand;
+		private string _model;
+		private int _batteryLevel;
+
+		private bool _isOn;
+		#endregion
+
+		#region properties
+
+		public string Brand
+		{
+			get { return _brand; }
+		}
+
+		public string Model
+		{
+			get { return _model; }
+		}
+
+		public int BatteryLevel
+		{
+			get { return _batteryLevel; }
+			set
+			{
+				if (value < 0)
+					_batteryLevel = 0;
+				else if (value > 100)
+					_batteryLevel = 100;
+				else
+					_batteryLevel = value;
+			}
+		}
+		#endregion
+
+		#region consturctors
+
+		public SmartPhone()
+		{
+			_brand = "Unknown";
+			_model = "Generic";
+		}
+
+		public SmartPhone(string brand, string model)
+		{
+			_brand = brand;
+			_model = model;
+		}
+
+		#endregion
+
+		#region Methods
+
+		public int Charge()
+		{
+		if (BatteryLevel < 100)
+			{
+				BatteryLevel += 10;
+			}
+			return BatteryLevel;
+		}
+
+		public int charge(int amount)
+		{ return BatteryLevel += amount; }
+
+		public bool togglePower()
+		{
+			_isOn = !_isOn;
+			return _isOn;
+		}
+		public string GetSpecs()
+		{
+			return $"Brand: {Brand}, Model: {Model}, Battery: {BatteryLevel}%, Power: {(_isOn ? "On" : "Off")}";
+		}
+	}
+		#endregion
+}

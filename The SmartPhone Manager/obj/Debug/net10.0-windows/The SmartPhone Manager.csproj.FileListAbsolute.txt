@@ -1,0 +1,16 @@
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\The_SmartPhone_Manager.Form1.resources
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\The SmartPhone Manager.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\The SmartPhone Manager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\The SmartPhone Manager.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\The SmartPhone Manager.AssemblyInfo.cs
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\The SmartPhone Manager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\bin\Debug\net10.0-windows\The SmartPhone Manager.exe
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\bin\Debug\net10.0-windows\The SmartPhone Manager.deps.json
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\bin\Debug\net10.0-windows\The SmartPhone Manager.runtimeconfig.json
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\bin\Debug\net10.0-windows\The SmartPhone Manager.dll
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\bin\Debug\net10.0-windows\The SmartPhone Manager.pdb
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\The SmartPhone Manager.dll
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\refint\The SmartPhone Manager.dll
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\The SmartPhone Manager.pdb
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\The SmartPhone Manager.genruntimeconfig.cache
+C:\Users\Admin\source\repos\The SmartPhone Manager\The SmartPhone Manager\obj\Debug\net10.0-windows\ref\The SmartPhone Manager.dll
